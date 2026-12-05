@@ -43,7 +43,7 @@ The 0.4.0 and 0.4.1 installers under *Releases* are old, unsigned betas, and Win
 
 ## Support
 
-[info@softcodex.co.uk](mailto:info@softcodex.co.uk) · [softcodex.co.uk](https://softcodex.co.uk/)
+[info@softcodex.co.uk](mailto:info@softcodex.co.uk) · [softcodex.co.uk](https://softcodex.co.uk/) · [Facebook](https://www.facebook.com/SoftCodeXLTD/)
 
 This repository holds public information and downloads only. The source code is private.
 
