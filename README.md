@@ -1,253 +1,50 @@
-# Media2Excel Releases
+# Media2Excel
 
-Official Windows releases and update files for **Media2Excel**, developed by **SoftCodeX LTD**.
+**Free PDF to Excel converter for Windows, by SoftCodeX LTD.** It turns tables in PDFs, scanned pages, photos and screenshots into editable Excel spreadsheets. Your documents are read on your own PC, so you do not upload them to a conversion website.
 
-Media2Excel is a Windows desktop application for converting tables from PDFs, scanned documents, and supported image files into editable Excel workbooks.
+## Download
 
-> **Current release:** Media2Excel 0.4.1 Beta  
-> **Platform:** Windows 10 / 11, 64-bit  
-> **Price:** Free during Beta  
-> **Processing:** Local on the user's computer
+| | |
+|---|---|
+| **Microsoft Store** | [Get Media2Excel](https://apps.microsoft.com/detail/9pcpk7lcxh5h) |
+| **.exe installer, signed by Microsoft** | [Download the installer](https://get.microsoft.com/installer/download/9PCPK7LCXH5H?cid=github) (installs the Store version and keeps it updated) |
+| **Product page** | [softcodex.co.uk/media2excel](https://softcodex.co.uk/media2excel) |
+| **Guide** | [How to convert a PDF table to Excel on Windows](https://softcodex.co.uk/guides/pdf-to-excel-windows) |
 
----
+Current version: **0.4.4 Beta** · Windows 10 and 11, 64-bit · Free during beta
 
-## Download Media2Excel
+![A document beside the Excel table Media2Excel made from it](https://softcodex.co.uk/img/media2excel/media2excel-result-side-by-side-1600.webp)
 
-Download the latest public Beta installer:
+## What it does
 
-**[Download Media2Excel for Windows](https://github.com/Haseeb00Khawaja/media2excel-releases/releases/download/v0.4.1-beta/Media2Excel-Setup.exe)**
+- Reads PDF, PNG, JPG, TIFF and BMP; saves Excel (.xlsx) and CSV
+- Shows the result beside the original; point at a cell to find it on the page
+- Marks doubtful readings on scans and photos, and lets you edit cells with undo
+- Keeps multi-page statements as one sheet per page and checks running balances
+- Reads phone photos and till receipts
+- Converts several files at once and combines them into one workbook
+- Offers optional free reading models matched to your PC
 
-Official product page:
+## New in 0.4.4
 
-**https://softcodex.co.uk/pdf-to-excel/**
+A new interface with side-by-side checking, a new default reader (PP-OCRv6 Small), cell editing, several files at once, statements, photos and receipts, paste from the clipboard, history, a tour and help, and feedback from inside the app.
 
----
+## Limits
 
-## What Media2Excel Does
+It is a beta, tested mainly on English documents. Very poor scans may give no table, complicated layouts can put figures in the wrong column, and cell colours and fonts are not copied. **Always check important figures against the original.**
 
-Media2Excel is designed to reduce the manual work involved in moving structured information from documents into spreadsheets.
+## Privacy
 
-It can process supported:
+Conversion happens on your computer. Files, file names and contents are not sent to SoftCodeX. A message or star rating is sent only when you press the button. [Privacy policy](https://softcodex.co.uk/privacy)
 
-- PDF documents
-- scanned PDFs
-- PNG images
-- JPG / JPEG images
-- TIFF images
-- BMP images
+## Older releases on this page
 
-Detected tables are exported into Excel workbooks that can be reviewed, edited, analysed, and used in existing spreadsheet workflows.
+The 0.4.0 and 0.4.1 installers under *Releases* are old, unsigned betas, and Windows may warn about or block them. Please use the Microsoft Store or the signed installer above. The `beta/latest.json` file here serves the update check of those old versions.
 
----
+## Support
 
-## OCR Engines
+[info@softcodex.co.uk](mailto:info@softcodex.co.uk) · [softcodex.co.uk](https://softcodex.co.uk/)
 
-Media2Excel currently includes two local OCR engines.
-
-### Tesseract
-
-A mature and widely used OCR engine included directly with Media2Excel.
-
-It is a strong general-purpose choice and remains the default OCR engine.
-
-### PP-OCRv6 Small
-
-Media2Excel also includes **PP-OCRv6 Small**, running locally through RapidOCR and ONNX Runtime.
-
-It provides an alternative recognition engine that can perform differently on difficult scans, symbols, and document layouts.
-
-Users can switch between both engines directly from the conversion screen.
-
----
-
-## PDF Text Handling
-
-Media2Excel provides two PDF text-processing modes.
-
-### Auto — Recommended
-
-Uses the PDF's embedded text when usable.
-
-This is normally the fastest option for digitally generated PDFs.
-
-### Force OCR
-
-Ignores the PDF's embedded text and visually reads the rendered page using the selected OCR engine.
-
-This can be useful for:
-
-- scanned documents
-- broken or inaccurate embedded PDF text
-- image-based documents
-- documents where Auto produces incorrect results
-
----
-
-## Local Document Processing
-
-Media2Excel performs document conversion **locally on the Windows computer running the application**.
-
-Source documents do not need to be uploaded to an online document-conversion server.
-
-This makes Media2Excel suitable for workflows involving:
-
-- financial statements
-- business reports
-- administrative records
-- archived documents
-- scanned tables
-- internal business documents
-
-Internet connectivity may still be used for software update checks and other online application services.
-
----
-
-## Excel Output
-
-Media2Excel creates `.xlsx` workbooks from detected tables.
-
-The generated workbook can then be opened in Microsoft Excel or other compatible spreadsheet software.
-
-Automated table extraction and OCR are not guaranteed to be perfect.
-
-Users should always review important:
-
-- financial figures
-- decimal values
-- currency symbols
-- negative numbers
-- table columns
-- worksheet structure
-- OCR-derived text
-
-before relying on the result for critical work.
-
----
-
-## Application Updates
-
-Starting with **Media2Excel 0.4.1**, the application includes a cryptographically signed update system.
-
-Update information is published through this repository and verified by Media2Excel before it is trusted.
-
-The update system supports:
-
-- newer-version notifications
-- optional update periods
-- release deadlines
-- required updates for future releases
-- signed update manifests
-- strict approved download locations
-
-A mandatory update is only enforced when Media2Excel receives a valid update manifest signed by SoftCodeX.
-
-Invalid signatures, malformed update information, or ordinary network failures do not cause a mandatory-update lockout.
-
-The current signed Beta update manifest is located at:
-
-`beta/latest.json`
-
----
-
-## Release Files
-
-Public releases use the permanent installer filename:
-
-`Media2Excel-Setup.exe`
-
-This allows the Media2Excel website and application update system to use consistent download behaviour between releases.
-
-Release tags follow a format such as:
-
-`v0.4.1-beta`
-
----
-
-## Windows Security Notice
-
-Media2Excel is currently distributed as an **unsigned Beta Windows application**.
-
-Because the executable does not yet have a trusted Windows code-signing certificate, Microsoft Defender SmartScreen or Windows Smart App Control may warn about or block the application on some systems.
-
-SoftCodeX does not recommend disabling or bypassing Windows security controls.
-
-If the current Beta is blocked by your device's security policy, wait for a future digitally signed release or use Media2Excel only on a system whose existing security policy permits it.
-
----
-
-## Current Beta Features
-
-Media2Excel 0.4.1 Beta includes:
-
-- PDF table extraction
-- scanned-document OCR
-- image-to-Excel conversion
-- Tesseract OCR
-- PP-OCRv6 Small OCR
-- Auto PDF text extraction
-- Force OCR mode
-- selectable OCR engine
-- local document processing
-- editable Excel workbook output
-- signed software-update infrastructure
-- Windows installer
-- Windows 10 / 11 support
-
----
-
-## Repository Purpose
-
-This repository is intentionally separate from the private Media2Excel source-code repository.
-
-It is used only for public distribution-related files such as:
-
-- Windows installers
-- release notes
-- signed update manifests
-- public release metadata
-
-The application's private source code and private signing keys are **not stored here**.
-
----
-
-## Security
-
-Update manifests are cryptographically signed.
-
-The private update-signing key is stored separately from both the Media2Excel source repository and this public releases repository.
-
-Only the public verification key is embedded inside the application.
-
-Never download Media2Excel installers from unofficial mirrors when an official SoftCodeX or GitHub release is available.
-
----
-
-## About SoftCodeX
-
-**Media2Excel** is developed by **SoftCodeX LTD**.
-
-SoftCodeX builds desktop software, automation tools, data-processing systems, and custom software solutions.
-
-Website:
-
-**https://softcodex.co.uk/**
-
-Support:
-
-**info@softcodex.co.uk**
-
----
-
-## Feedback
-
-Media2Excel is currently in Beta.
-
-Bug reports, conversion-quality feedback, and real-world document testing help improve future releases.
-
-For support or enquiries:
-
-**info@softcodex.co.uk**
-
----
+This repository holds public information and downloads only. The source code is private.
 
 Copyright © 2026 SoftCodeX LTD. All rights reserved.
